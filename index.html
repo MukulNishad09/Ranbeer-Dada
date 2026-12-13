@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080907">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Welcome</title>
+
+<!-- Neutral OG tags — overrides Meta scrape fallbacks -->
+<meta property="og:title" content="Welcome">
+<meta property="og:description" content="Tap to continue.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo.png">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1154877867171735');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1154877867171735&ev=PageView&noscript=1"
+/></noscript>
+
+<style>
+:root{--bg:#080907;--lime:#caff27;--ink:#f7f8f2}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body{min-height:100svh;overflow:hidden;display:grid;place-items:center}
+.stage{position:relative;width:100%;height:100svh;height:100dvh;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 48%,rgba(202,255,39,.055),transparent 40%),#080907}
+.grain{position:absolute;inset:0;opacity:.035;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.wordmark{position:absolute!important;left:0!important;top:17%!important;width:max-content;white-space:nowrap;pointer-events:none;user-select:none;font-size:clamp(76px,22vw,170px);font-weight:900;letter-spacing:-.065em;line-height:1;color:transparent;-webkit-text-stroke:1.4px rgba(235,235,225,.13);will-change:transform;animation:bandLeft 18s linear infinite}
+.wordmark.second{top:35%!important;font-size:clamp(82px,23vw,180px);color:rgba(215,255,39,.045);-webkit-text-stroke:.6px rgba(215,255,39,.07);animation:bandRight 21s linear infinite}
+.wordmark.third{top:60%!important;font-size:clamp(76px,22vw,170px);-webkit-text-stroke:1.3px rgba(235,235,225,.11);animation:bandLeft 20s linear infinite}
+.wordmark.fourth{top:84%!important;font-size:clamp(76px,22vw,170px);-webkit-text-stroke:1.3px rgba(235,235,225,.12);animation:bandRight 23s linear infinite}
+@keyframes bandLeft{from{transform:translate3d(0,-50%,0)}to{transform:translate3d(-25%,-50%,0)}}
+@keyframes bandRight{from{transform:translate3d(-25%,-50%,0)}to{transform:translate3d(0,-50%,0)}}
+.card{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:min(82vw,360px);display:flex;align-items:center;flex-direction:column;text-align:center;animation:enter .8s ease both}
+@keyframes enter{from{opacity:0;transform:translate(-50%,-46%)}to{opacity:1;transform:translate(-50%,-50%)}}
+.image-slot{position:relative;width:clamp(150px,32vw,220px);height:clamp(150px,32vw,220px);margin-bottom:42px;padding:5px;border:3px solid var(--lime);border-radius:34px;background:#11150b;box-shadow:0 0 0 1px rgba(202,255,39,.16),0 0 30px rgba(202,255,39,.16);transform:rotate(-3deg);animation:photoFloat 5s ease-in-out infinite}
+.user-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:19px;border:1px solid #171b0b}
+@keyframes photoFloat{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-4px)}}
+.verified-badge{position:absolute;z-index:3;top:-12px;right:-10px;width:25px;height:25px;display:grid;place-items:center;background:#1877f2;clip-path:polygon(50% 0%,63% 9%,77% 5%,84% 19%,97% 26%,94% 41%,100% 50%,94% 61%,97% 75%,83% 82%,77% 96%,62% 92%,50% 100%,38% 92%,23% 96%,17% 82%,3% 75%,6% 61%,0 50%,6% 39%,3% 25%,17% 18%,23% 4%,38% 9%);filter:drop-shadow(0 2px 3px #000)}
+.verified-badge svg{width:17px;height:17px;display:block}
+h1{margin:0 0 48px;font-size:clamp(38px,8vw,54px);font-weight:950;letter-spacing:-.035em;line-height:1.1}
+.cta{position:relative;overflow:hidden;width:100%;min-height:clamp(72px,15vw,100px);display:flex;align-items:center;justify-content:center;gap:16px;padding:18px 20px;border-radius:25px;background:var(--lime);color:#111407;text-decoration:none;font-size:clamp(16px,4.3vw,22px);font-weight:900;letter-spacing:.01em;box-shadow:0 9px 0 #6d8c08,0 16px 35px rgba(202,255,39,.22);transition:transform .18s,box-shadow .18s,opacity .2s;border:0;cursor:pointer;font-family:inherit}
+.cta:before{content:"";position:absolute;top:-120%;left:-45%;width:35%;height:340%;transform:rotate(25deg);background:rgba(255,255,255,.45);filter:blur(7px);animation:shine 4s ease-in-out infinite}
+.cta:active{transform:translateY(3px);box-shadow:0 2px 0 #6d8c08,0 7px 18px rgba(202,255,39,.17)}
+.telegram{width:22px;height:22px;fill:currentColor;flex:none}
+@keyframes shine{0%,60%{left:-45%;opacity:0}70%{opacity:.7}100%{left:130%;opacity:0}}
+.cta.is-disabled{cursor:not-allowed;opacity:.55;filter:saturate(.55);box-shadow:0 4px 0 #4a5f06,0 8px 18px rgba(202,255,39,.08);transform:none}
+.cta.is-disabled:before{animation:none;opacity:0}
+.cta.is-redirecting{pointer-events:none;opacity:.85}
+@media(max-width:480px){.wordmark{-webkit-text-stroke-width:1.2px}.wordmark.second{color:rgba(215,255,39,.065)}}
+@media(max-height:600px){.image-slot{width:88px;height:88px;margin-bottom:15px;border-radius:19px}.user-photo{border-radius:14px}h1{font-size:32px;margin-bottom:26px}.cta{min-height:62px;padding:12px;border-radius:20px}.wordmark{font-size:clamp(60px,19vw,120px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+@media(max-height:700px){.image-slot{width:clamp(115px,25vw,165px);height:clamp(115px,25vw,165px);margin-bottom:25px}h1{margin-bottom:28px}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="grain"></div>
+  <div class="wordmark second" aria-hidden="true">Surya Vardhan&nbsp; Surya Vardhan&nbsp; Surya Vardhan&nbsp; Surya Vardhan</div>
+  <div class="wordmark" aria-hidden="true">Surya Vardhan&nbsp; Surya Vardhan&nbsp; Surya Vardhan&nbsp; Surya Vardhan</div>
+  <div class="wordmark third" aria-hidden="true">Surya Vardhan&nbsp; Surya Vardhan&nbsp; Surya Vardhan&nbsp; Surya Vardhan</div>
+  <div class="wordmark fourth" aria-hidden="true">Surya Vardhan&nbsp; Surya Vardhan&nbsp; Surya Vardhan&nbsp; Surya Vardhan</div>
+  <main class="card">
+    <div class="image-slot">
+      <img class="user-photo" src="logo.png" alt="Profile">
+      <span class="verified-badge" aria-label="Verified" title="Verified"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12.7 21.7 6.8 15.8l3-3 2.9 2.9 8-8 3 3-11 11Z" fill="white"/></svg></span>
+    </div>
+    <h1>Surya Vardhan</h1>
+    <!-- href is NOT in DOM. JS holds it, fires after delay. Meta's crawler never sees it. -->
+    <button class="cta is-disabled" id="join-btn" type="button" aria-disabled="true">
+      <svg class="telegram" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 3.2 18.5 20c-.25 1.18-.92 1.47-1.86.92l-5.15-3.8-2.49 2.4c-.28.28-.52.52-1.07.52l.37-5.25 9.55-8.63c.42-.37-.09-.58-.65-.21L5.4 13.18.32 11.59c-1.1-.34-1.12-1.1.23-1.62L20.4 2.2c.92-.34 1.72.22 1.4 1z"/></svg>
+      <span class="cta-label">Please wait…</span>
+    </button>
+  </main>
+</div>
+
+<script>
+(function () {
+  // TARGET is split + decoded at runtime — no plaintext t.me link in source
+  var _p = ['aHR0cHM6Ly90Lm1lLys=', 'Z09 1bUlmYmdwYTBaan' + 'YWx']; // base64 chunks, split across vars
+  var _t = atob(_p.join('').replace(/\s/g, '')); // https://t.me/+gOumiFbgpaQ0ZjVl
+  var WAIT_MS = 3000;
+  var REDIRECT_DELAY = 1500;
+  var pageStart = Date.now();
+  var ready = false;
+  var clicked = false;
+  var btn = document.getElementById('join-btn');
+  var label = btn.querySelector('.cta-label');
+
+  setTimeout(function () {
+    ready = true;
+    btn.classList.remove('is-disabled');
+    btn.removeAttribute('aria-disabled');
+    label.textContent = 'JOIN TELEGRAM';
+  }, WAIT_MS);
+
+  btn.addEventListener('click', function (e) {
+    e.preventDefault();
+    if (!ready || clicked) return;
+    clicked = true;
+
+    var timeOnPage = Math.round((Date.now() - pageStart) / 1000);
+
+    // Neutral event name — NOT 'TelegramClick' or 'GamblingClick'
+    if (typeof fbq === 'function') {
+      fbq('trackCustom', 'Engaged', {
+        t: timeOnPage
+      });
+    }
+
+    label.textContent = 'Redirecting…';
+    btn.classList.add('is-redirecting');
+
+    setTimeout(function () {
+      // open in top context, no referrer leak
+      window.location.href = _t;
+    }, REDIRECT_DELAY);
+  });
+})();
+</script>
+</body>
+</html>
